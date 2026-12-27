@@ -1,6 +1,6 @@
 # CampusGPT - AI-Powered University Knowledge Assistant
 
-CampusGPT is a Project 1 for students/freshers. It demonstrates an end-to-end RAG application using a simple, student-friendly stack.
+CampusRAG-AI is a Project 1 for students/freshers. It demonstrates an end-to-end RAG application using a simple, student-friendly stack.
 
 ## Finalized stack
 - LLM: Groq `openai/gpt-oss-20b`
